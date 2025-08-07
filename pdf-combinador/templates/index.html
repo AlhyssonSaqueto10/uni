@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Combinar PDFs - Loggi e Olist</title>
+</head>
+<body>
+    <h1>Combinar PDFs por Cliente</h1>
+    <form method="post" action="/processar/" enctype="multipart/form-data">
+        <label>Arquivos de Etiquetas (Loggi):</label><br>
+        <input type="file" name="etiquetas" multiple required><br><br>
+
+        <label>Arquivos de DANFEs (ERP Olist):</label><br>
+        <input type="file" name="danfes" multiple required><br><br>
+
+        <button type="submit">Enviar e Processar</button>
+    </form>
+</body>
+</html>
